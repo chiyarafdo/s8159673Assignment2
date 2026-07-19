@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">s8159673Assignment2</string>
+
+    <string name="login_title">Sign In</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login">Login</string>
+
+    <string name="dashboard_title">My Lessons</string>
+
+    <string name="details_title">Details</string>
+</resources>

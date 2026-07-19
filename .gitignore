@@ -1,0 +1,18 @@
+# Local config (machine-specific, never share)
+/local.properties
+
+# Build output (regenerates automatically)
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# IDE files
+.idea/**
+!.idea/codeStyles
+*.iml
+.DS_Store
+
+# Gradle
+.gradle
